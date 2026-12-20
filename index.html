@@ -29,8 +29,8 @@ h1{font:800 clamp(3rem,10vw,5.5rem)/0.95 "Arial Black","Impact",sans-serif;margi
 .tag{margin:10px 0 0;color:var(--mute);font-size:1.1rem}
 .live{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
 .chip{display:flex;align-items:center;gap:9px;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.98rem}
-.dot{display:inline-block;width:12px;height:12px;min-width:12px;border-radius:50%;clip-path:circle(50%);background:#6b7683;flex:none}
-.dot.on{background:#57cbde}.dot.playing{background:#90ba3c}.dot.away{background:#e8b339}
+.chip .dot{display:inline-block;box-sizing:border-box;width:10px;height:10px;min-width:10px;min-height:10px;padding:0;margin:0;border:0;border-radius:50%;background:#6b7683;flex:none}
+.chip .dot.on{background:#57cbde}.chip .dot.playing{background:#90ba3c}.chip .dot.away{background:#e8b339}
 nav{display:flex;gap:18px;margin-top:28px;flex-wrap:wrap}
 nav a{text-decoration:none;color:var(--text);border-bottom:2px solid var(--line);padding-bottom:2px}
 nav a:hover{border-color:var(--accent)}
@@ -68,6 +68,7 @@ footer{padding:36px 0 60px;color:var(--mute);font-size:.95rem}
       <div class="chip" id="wx">Loading weather...</div>
     </div>
     <nav aria-label="Page sections">
+      <a href="#about">About</a>
       <a href="#steam">Steam stats</a>
       <a href="#games">Games</a>
       <a href="#links">Links</a>
@@ -76,6 +77,12 @@ footer{padding:36px 0 60px;color:var(--mute);font-size:.95rem}
 </header>
 
 <main class="wrap">
+  <section id="about">
+    <h2>About me</h2>
+    <p>I'm Jeven, and I spend most of my free time on Steam. Counter-Strike 2 and Rocket League take up the biggest share, and lately I've been trying out Deadlock too.</p>
+    <p>I collect achievements, trade items, and hunt for rare badges. I've made 455 trades and over 2,000 Market transactions, so if it's in the inventory, I probably have a story about how I got it.</p>
+  </section>
+
   <section id="steam">
     <h2>Steam in numbers</h2>
     <div class="stats">
@@ -91,7 +98,7 @@ footer{padding:36px 0 60px;color:var(--mute);font-size:.95rem}
   </section>
 
   <section id="games">
-    <h2>What I play</h2>
+    <h2>What I'm Playing</h2>
     <div class="games">
       <article class="game">
         <div><h3>Counter-Strike 2</h3><small>Main game. Wears the Global Sentinel badge.</small></div>
