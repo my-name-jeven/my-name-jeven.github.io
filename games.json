@@ -1,5 +1,670 @@
-{"complete":false,"games":[
-{"appid":730,"name":"Counter-Strike 2","minutes":50640},
-{"appid":252950,"name":"Rocket League","minutes":23940},
-{"appid":1422450,"name":"Deadlock","minutes":408}
-]}
+{
+  "complete": true,
+  "games": [
+    {
+      "appid": 730,
+      "name": "Counter-Strike 2",
+      "minutes": 50700
+    },
+    {
+      "appid": 252490,
+      "name": "Rust",
+      "minutes": 36790
+    },
+    {
+      "appid": 252950,
+      "name": "Rocket League",
+      "minutes": 23966
+    },
+    {
+      "appid": 1938090,
+      "name": "Call of Duty®",
+      "minutes": 11421
+    },
+    {
+      "appid": 1172470,
+      "name": "Apex Legends",
+      "minutes": 10991
+    },
+    {
+      "appid": 2507950,
+      "name": "Delta Force",
+      "minutes": 9129
+    },
+    {
+      "appid": 2767030,
+      "name": "Marvel Rivals",
+      "minutes": 5605
+    },
+    {
+      "appid": 271590,
+      "name": "Grand Theft Auto V Legacy",
+      "minutes": 5304
+    },
+    {
+      "appid": 3240220,
+      "name": "Grand Theft Auto V Enhanced",
+      "minutes": 3754
+    },
+    {
+      "appid": 945360,
+      "name": "Among Us",
+      "minutes": 2563
+    },
+    {
+      "appid": 346110,
+      "name": "ARK: Survival Evolved",
+      "minutes": 2218
+    },
+    {
+      "appid": 1149460,
+      "name": "Icarus",
+      "minutes": 1742
+    },
+    {
+      "appid": 2357570,
+      "name": "Overwatch®",
+      "minutes": 1615
+    },
+    {
+      "appid": 264710,
+      "name": "Subnautica",
+      "minutes": 1556
+    },
+    {
+      "appid": 1085660,
+      "name": "Destiny 2",
+      "minutes": 1500
+    },
+    {
+      "appid": 1245620,
+      "name": "ELDEN RING",
+      "minutes": 1295
+    },
+    {
+      "appid": 1366800,
+      "name": "Crosshair X",
+      "minutes": 1243
+    },
+    {
+      "appid": 304930,
+      "name": "Unturned",
+      "minutes": 1119
+    },
+    {
+      "appid": 3527290,
+      "name": "PEAK",
+      "minutes": 1014
+    },
+    {
+      "appid": 4731620,
+      "name": "Fortune Mill",
+      "minutes": 979
+    },
+    {
+      "appid": 2641470,
+      "name": "Spectre Divide",
+      "minutes": 944
+    },
+    {
+      "appid": 3768760,
+      "name": "007 First Light",
+      "minutes": 837
+    },
+    {
+      "appid": 304050,
+      "name": "Trove",
+      "minutes": 750
+    },
+    {
+      "appid": 920210,
+      "name": "LEGO® Star Wars™: The Skywalker Saga",
+      "minutes": 641
+    },
+    {
+      "appid": 240720,
+      "name": "Getting Over It with Bennett Foddy",
+      "minutes": 621
+    },
+    {
+      "appid": 632360,
+      "name": "Risk of Rain 2",
+      "minutes": 584
+    },
+    {
+      "appid": 431960,
+      "name": "Wallpaper Engine",
+      "minutes": 567
+    },
+    {
+      "appid": 2379780,
+      "name": "Balatro",
+      "minutes": 557
+    },
+    {
+      "appid": 1205970,
+      "name": "MX vs ATV Legends",
+      "minutes": 546
+    },
+    {
+      "appid": 714010,
+      "name": "Aimlabs",
+      "minutes": 529
+    },
+    {
+      "appid": 4704690,
+      "name": "MECCHA CHAMELEON",
+      "minutes": 521
+    },
+    {
+      "appid": 3595270,
+      "name": "Call of Duty®: Modern Warfare® III",
+      "minutes": 513
+    },
+    {
+      "appid": 5088440,
+      "name": "Rip It! Card Collector",
+      "minutes": 482
+    },
+    {
+      "appid": 1818750,
+      "name": "MultiVersus",
+      "minutes": 460
+    },
+    {
+      "appid": 1172620,
+      "name": "Sea of Thieves",
+      "minutes": 447
+    },
+    {
+      "appid": 3564740,
+      "name": "Where Winds Meet",
+      "minutes": 427
+    },
+    {
+      "appid": 221100,
+      "name": "DayZ",
+      "minutes": 416
+    },
+    {
+      "appid": 2807960,
+      "name": "Battlefield™ 6",
+      "minutes": 414
+    },
+    {
+      "appid": 1422450,
+      "name": "Deadlock",
+      "minutes": 411
+    },
+    {
+      "appid": 105600,
+      "name": "Terraria",
+      "minutes": 399
+    },
+    {
+      "appid": 2076040,
+      "name": "THE FINALS PLAYTEST",
+      "minutes": 395
+    },
+    {
+      "appid": 645630,
+      "name": "Car Mechanic Simulator 2018",
+      "minutes": 387
+    },
+    {
+      "appid": 5258340,
+      "name": "One Million Coins",
+      "minutes": 376
+    },
+    {
+      "appid": 2217000,
+      "name": "Rivals of Aether II",
+      "minutes": 362
+    },
+    {
+      "appid": 3892270,
+      "name": "Gamble With Your Friends",
+      "minutes": 348
+    },
+    {
+      "appid": 1501750,
+      "name": "Lords of the Fallen",
+      "minutes": 340
+    },
+    {
+      "appid": 2943730,
+      "name": "FragPunk Playtest",
+      "minutes": 333
+    },
+    {
+      "appid": 471710,
+      "name": "Rec Room",
+      "minutes": 292
+    },
+    {
+      "appid": 1290000,
+      "name": "PowerWash Simulator",
+      "minutes": 253
+    },
+    {
+      "appid": 1808500,
+      "name": "ARC Raiders",
+      "minutes": 250
+    },
+    {
+      "appid": 4001890,
+      "name": "How to Fish",
+      "minutes": 247
+    },
+    {
+      "appid": 671860,
+      "name": "BattleBit Remastered",
+      "minutes": 226
+    },
+    {
+      "appid": 107410,
+      "name": "Arma 3",
+      "minutes": 219
+    },
+    {
+      "appid": 1091500,
+      "name": "Cyberpunk 2077",
+      "minutes": 210
+    },
+    {
+      "appid": 4421010,
+      "name": "Bills Must Be Paid",
+      "minutes": 193
+    },
+    {
+      "appid": 292030,
+      "name": "The Witcher 3: Wild Hunt — Remastered",
+      "minutes": 189
+    },
+    {
+      "appid": 2141730,
+      "name": "Backrooms: Escape Together",
+      "minutes": 183
+    },
+    {
+      "appid": 438100,
+      "name": "VRChat",
+      "minutes": 159
+    },
+    {
+      "appid": 3981100,
+      "name": "Leaf it Alone",
+      "minutes": 152
+    },
+    {
+      "appid": 578080,
+      "name": "PUBG: BATTLEGROUNDS",
+      "minutes": 150
+    },
+    {
+      "appid": 677620,
+      "name": "Splitgate",
+      "minutes": 128
+    },
+    {
+      "appid": 688130,
+      "name": "Pogostuck: Rage With Your Friends",
+      "minutes": 124
+    },
+    {
+      "appid": 2835570,
+      "name": "Buckshot Roulette",
+      "minutes": 122
+    },
+    {
+      "appid": 2961530,
+      "name": "Fears to Fathom - Woodbury Getaway",
+      "minutes": 116
+    },
+    {
+      "appid": 3948120,
+      "name": "Scritchy Scratchy",
+      "minutes": 111
+    },
+    {
+      "appid": 915320,
+      "name": "Pixel Strike 3D",
+      "minutes": 108
+    },
+    {
+      "appid": 2709120,
+      "name": "Clamb",
+      "minutes": 103
+    },
+    {
+      "appid": 1957780,
+      "name": "Ghosts Of Tabor",
+      "minutes": 96
+    },
+    {
+      "appid": 2073620,
+      "name": "Arena Breakout: Infinite",
+      "minutes": 95
+    },
+    {
+      "appid": 1238860,
+      "name": "Battlefield 4™ ",
+      "minutes": 92
+    },
+    {
+      "appid": 700580,
+      "name": "Rust - Staging Branch",
+      "minutes": 91
+    },
+    {
+      "appid": 1590320,
+      "name": "Bro Falls: Ultimate Showdown",
+      "minutes": 89
+    },
+    {
+      "appid": 1128810,
+      "name": "RISK: Global Domination",
+      "minutes": 88
+    },
+    {
+      "appid": 2139460,
+      "name": "Once Human",
+      "minutes": 87
+    },
+    {
+      "appid": 431240,
+      "name": "Golf With Your Friends",
+      "minutes": 85
+    },
+    {
+      "appid": 824270,
+      "name": "KovaaK's",
+      "minutes": 84
+    },
+    {
+      "appid": 1568590,
+      "name": "Goose Goose Duck",
+      "minutes": 82
+    },
+    {
+      "appid": 582500,
+      "name": "We Were Here",
+      "minutes": 78
+    },
+    {
+      "appid": 332950,
+      "name": "Dark Deception",
+      "minutes": 74
+    },
+    {
+      "appid": 3712080,
+      "name": "Funnel Runners",
+      "minutes": 74
+    },
+    {
+      "appid": 201230,
+      "name": "EverQuest II",
+      "minutes": 72
+    },
+    {
+      "appid": 1183940,
+      "name": "Scavengers",
+      "minutes": 72
+    },
+    {
+      "appid": 2923300,
+      "name": "Banana",
+      "minutes": 69
+    },
+    {
+      "appid": 640590,
+      "name": "The LEGO® NINJAGO® Movie Video Game",
+      "minutes": 64
+    },
+    {
+      "appid": 1533390,
+      "name": "Gorilla Tag",
+      "minutes": 62
+    },
+    {
+      "appid": 1782210,
+      "name": "Crab Game",
+      "minutes": 61
+    },
+    {
+      "appid": 1818450,
+      "name": "STALZONE",
+      "minutes": 61
+    },
+    {
+      "appid": 823130,
+      "name": "Totally Accurate Battlegrounds",
+      "minutes": 53
+    },
+    {
+      "appid": 1104640,
+      "name": "New Frontier",
+      "minutes": 46
+    },
+    {
+      "appid": 1689190,
+      "name": "RAYZE",
+      "minutes": 43
+    },
+    {
+      "appid": 250900,
+      "name": "The Binding of Isaac: Rebirth",
+      "minutes": 39
+    },
+    {
+      "appid": 2021910,
+      "name": "FPS Chess",
+      "minutes": 38
+    },
+    {
+      "appid": 1180380,
+      "name": "Stay Out",
+      "minutes": 36
+    },
+    {
+      "appid": 3585800,
+      "name": "Keep Digging",
+      "minutes": 35
+    },
+    {
+      "appid": 444090,
+      "name": "Paladins",
+      "minutes": 34
+    },
+    {
+      "appid": 2073850,
+      "name": "THE FINALS",
+      "minutes": 32
+    },
+    {
+      "appid": 1366290,
+      "name": "Kill It With Fire: HEATWAVE",
+      "minutes": 31
+    },
+    {
+      "appid": 1468260,
+      "name": "Leaf Blower Revolution - Idle Game",
+      "minutes": 31
+    },
+    {
+      "appid": 1182020,
+      "name": "WGT Golf",
+      "minutes": 30
+    },
+    {
+      "appid": 585690,
+      "name": "Minimalism",
+      "minutes": 28
+    },
+    {
+      "appid": 1625450,
+      "name": "Muck",
+      "minutes": 28
+    },
+    {
+      "appid": 1241100,
+      "name": "POLYGON",
+      "minutes": 27
+    },
+    {
+      "appid": 322330,
+      "name": "Don't Starve Together",
+      "minutes": 25
+    },
+    {
+      "appid": 1671340,
+      "name": "Fears to Fathom - Episode 1",
+      "minutes": 25
+    },
+    {
+      "appid": 893520,
+      "name": "CreativeDestruction",
+      "minutes": 23
+    },
+    {
+      "appid": 792220,
+      "name": "Paunch",
+      "minutes": 15
+    },
+    {
+      "appid": 203290,
+      "name": "America's Army: Proving Grounds",
+      "minutes": 13
+    },
+    {
+      "appid": 1600360,
+      "name": "The Cycle Playtest",
+      "minutes": 12
+    },
+    {
+      "appid": 1239300,
+      "name": "Gravewood High",
+      "minutes": 10
+    },
+    {
+      "appid": 1284210,
+      "name": "Guild Wars 2®",
+      "minutes": 9
+    },
+    {
+      "appid": 1482620,
+      "name": "Slappyball",
+      "minutes": 7
+    },
+    {
+      "appid": 8870,
+      "name": "BioShock Infinite",
+      "minutes": 0
+    },
+    {
+      "appid": 34870,
+      "name": "Sniper Ghost Warrior 2",
+      "minutes": 0
+    },
+    {
+      "appid": 49520,
+      "name": "Borderlands 2",
+      "minutes": 0
+    },
+    {
+      "appid": 70600,
+      "name": "Worms Ultimate Mayhem",
+      "minutes": 0
+    },
+    {
+      "appid": 204450,
+      "name": "Call of Juarez Gunslinger",
+      "minutes": 0
+    },
+    {
+      "appid": 231430,
+      "name": "Company of Heroes 2",
+      "minutes": 0
+    },
+    {
+      "appid": 407530,
+      "name": "ARK: Survival Of The Fittest",
+      "minutes": 0
+    },
+    {
+      "appid": 438640,
+      "name": "LEGO® STAR WARS™: The Force Awakens",
+      "minutes": 0
+    },
+    {
+      "appid": 462960,
+      "name": "Caveman World: Mountains of Unga Boonga",
+      "minutes": 0
+    },
+    {
+      "appid": 569610,
+      "name": "Distant Space",
+      "minutes": 0
+    },
+    {
+      "appid": 582660,
+      "name": "Black Desert",
+      "minutes": 0
+    },
+    {
+      "appid": 613100,
+      "name": "House Flipper",
+      "minutes": 0
+    },
+    {
+      "appid": 858710,
+      "name": "Gravity Circuit",
+      "minutes": 0
+    },
+    {
+      "appid": 1180660,
+      "name": "Tell Me Why",
+      "minutes": 0
+    },
+    {
+      "appid": 1224020,
+      "name": "Creepy Tale",
+      "minutes": 0
+    },
+    {
+      "appid": 1432910,
+      "name": "Godlike Burger",
+      "minutes": 0
+    },
+    {
+      "appid": 1741160,
+      "name": "Catch Me!",
+      "minutes": 0
+    },
+    {
+      "appid": 1836160,
+      "name": "PANELKI",
+      "minutes": 0
+    },
+    {
+      "appid": 2134770,
+      "name": "SteamWorld Build",
+      "minutes": 0
+    },
+    {
+      "appid": 2393160,
+      "name": "Nice Day for Fishing",
+      "minutes": 0
+    },
+    {
+      "appid": 2708280,
+      "name": "ESCAPE FROM BOYKISSER",
+      "minutes": 0
+    },
+    {
+      "appid": 4189120,
+      "name": "Debauchery & Magic",
+      "minutes": 0
+    }
+  ]
+}
