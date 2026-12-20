@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jeven's Steam games</title>
+<meta name="description" content="Every game in Jeven's Steam library, searchable and sortable by hours played.">
+<style>
+:root{--panel:rgba(18,22,28,.78);--line:#2c3541;--text:#e6ebf0;--mute:#8d99a8;--accent:#ff9f1c;--accent2:#5ec4ff}
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:#171a21}
+.bg video{width:100%;height:100%;object-fit:cover}
+.bg::after{content:"";position:absolute;inset:0;background:rgba(10,13,18,.45)}
+@media (prefers-reduced-motion: reduce){.bg video{display:none}}
+*{box-sizing:border-box}
+html{background:#171a21}
+body{margin:0;background:transparent;color:var(--text);font:17px/1.6 "Trebuchet MS","Segoe UI",system-ui,sans-serif}
+a{color:var(--accent2)}
+a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header{padding:48px 0 28px;border-bottom:1px solid var(--line)}
+.back{display:inline-block;color:var(--text);text-decoration:none;border-bottom:2px solid var(--line);padding-bottom:2px;margin-bottom:22px}
+.back:hover{border-color:var(--accent)}
+h1{font:800 clamp(2.4rem,8vw,4.2rem)/1 "Arial Black","Impact",sans-serif;margin:0;letter-spacing:-.02em}
+.sub{margin:10px 0 0;color:var(--mute)}
+.tools{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0}
+input,select{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:6px;padding:10px 14px;font:inherit}
+input{flex:1;min-width:200px}
+.note{background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:4px;padding:12px 16px;margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;padding-bottom:60px}
+.card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden;color:inherit;text-decoration:none}
+.card:hover{border-color:var(--accent)}
+.card img{display:block;width:100%;aspect-ratio:460/215;object-fit:cover;background:#10141a}
+.card div{padding:10px 14px 12px}
+.card b{display:block;font-size:1rem;line-height:1.3}
+.card span{color:var(--mute);font-size:.92rem}
+.empty{color:var(--mute);padding:20px 0}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><video autoplay muted loop playsinline src="https://shared.fastly.steamstatic.com/community_assets/images/items/3331000/28c883c3c4f5afd117aed5810b74349684d9df7c.webm"></video></div>
+<header>
+  <div class="wrap">
+    <a class="back" href="index.html">Back to home</a>
+    <h1>My Steam games</h1>
+    <p class="sub" id="count">Loading...</p>
+  </div>
+</header>
+<main class="wrap">
+  <div class="tools">
+    <input id="q" type="search" placeholder="Search my games" aria-label="Search my games">
+    <select id="sort" aria-label="Sort games">
+      <option value="hours">Most played</option>
+      <option value="az">A to Z</option>
+    </select>
+  </div>
+  <div id="note" class="note" hidden>Only a few games are listed so far. The full library fills in once the daily Steam update has run.</div>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden>No games match your search.</p>
+</main>
+<script>
+var all=[],complete=true;
+function hrs(m){var h=m/60;return h<1?(m?"Under 1 hr":"Not played"):(h>=100?Math.round(h):Math.round(h*10)/10)+" hrs";}
+function render(){
+  var q=document.getElementById("q").value.trim().toLowerCase();
+  var sort=document.getElementById("sort").value;
+  var list=all.filter(function(g){return g.name.toLowerCase().indexOf(q)>-1;});
+  list.sort(sort==="az"?function(a,b){return a.name.localeCompare(b.name)}:function(a,b){return b.minutes-a.minutes});
+  var grid=document.getElementById("grid");grid.innerHTML="";
+  list.forEach(function(g){
+    var a=document.createElement("a");a.className="card";
+    a.href="https://store.steampowered.com/app/"+g.appid;
+    var img=document.createElement("img");img.loading="lazy";img.alt="";
+    img.src="https://cdn.fastly.steamstatic.com/steam/apps/"+g.appid+"/header.jpg";
+    img.addEventListener("error",function(){img.style.visibility="hidden"});
+    var d=document.createElement("div"),b=document.createElement("b"),s=document.createElement("span");
+    b.textContent=g.name;s.textContent=hrs(g.minutes);
+    d.appendChild(b);d.appendChild(s);a.appendChild(img);a.appendChild(d);grid.appendChild(a);
+  });
+  document.getElementById("empty").hidden=list.length>0;
+}
+fetch("games.json?"+Date.now()).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+  all=d.games||[];complete=d.complete!==false;
+  document.getElementById("count").textContent=complete?all.length+" games in my library":"A few of my games";
+  document.getElementById("note").hidden=complete;
+  render();
+}).catch(function(){document.getElementById("count").textContent="Game list unavailable";});
+document.getElementById("q").addEventListener("input",render);
+document.getElementById("sort").addEventListener("change",render);
+</script>
+</body>
+</html>
