@@ -27,6 +27,10 @@ header{padding:64px 0 40px;border-bottom:1px solid var(--line)}
 .hero img{width:136px;height:136px;border-radius:50%;border:4px solid var(--accent);object-fit:cover;background:var(--panel)}
 h1{font:800 clamp(3rem,10vw,5.5rem)/0.95 "Arial Black","Impact",sans-serif;margin:0;letter-spacing:-.02em}
 .tag{margin:10px 0 0;color:var(--mute);font-size:1.1rem}
+.live{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.chip{display:flex;align-items:center;gap:9px;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.98rem}
+.dot{width:11px;height:11px;border-radius:50%;background:#6b7683;flex:none}
+.dot.on{background:#57cbde}.dot.game{background:#90ba3c}.dot.away{background:#e8b339}
 nav{display:flex;gap:18px;margin-top:28px;flex-wrap:wrap}
 nav a{text-decoration:none;color:var(--text);border-bottom:2px solid var(--line);padding-bottom:2px}
 nav a:hover{border-color:var(--accent)}
@@ -58,6 +62,10 @@ footer{padding:36px 0 60px;color:var(--mute);font-size:.95rem}
         <h1>Jeven</h1>
         <p class="tag">Gamer from the Cayman Islands. Level 51 on Steam, 844 hours deep in Counter-Strike 2.</p>
       </div>
+    </div>
+    <div class="live" aria-live="polite">
+      <div class="chip"><span class="dot" id="dot"></span><span id="steam">Checking Steam...</span></div>
+      <div class="chip" id="wx">Loading weather...</div>
     </div>
     <nav aria-label="Page sections">
       <a href="#steam">Steam stats</a>
@@ -114,5 +122,26 @@ footer{padding:36px 0 60px;color:var(--mute);font-size:.95rem}
 <footer>
   <div class="wrap">Stats taken from my Steam profile. Built with GitHub Pages.</div>
 </footer>
+<script>
+// Change these to set the weather location
+var PLACE={name:"Grand Cayman",lat:19.2869,lon:-81.3674};
+var WMO={0:"Clear",1:"Mostly clear",2:"Partly cloudy",3:"Overcast",45:"Fog",48:"Fog",51:"Light drizzle",53:"Drizzle",55:"Heavy drizzle",61:"Light rain",63:"Rain",65:"Heavy rain",71:"Light snow",73:"Snow",75:"Heavy snow",80:"Rain showers",81:"Rain showers",82:"Heavy showers",95:"Thunderstorm",96:"Thunderstorm",99:"Thunderstorm"};
+var STATES={0:"Offline",1:"Online",2:"Online (busy)",3:"Away",4:"Away",5:"Online",6:"Online"};
+fetch("https://api.open-meteo.com/v1/forecast?latitude="+PLACE.lat+"&longitude="+PLACE.lon+"&current=temperature_2m,weather_code&timezone=auto")
+ .then(function(r){return r.json()})
+ .then(function(d){
+  var c=d.current,t=Math.round(c.temperature_2m),f=Math.round(t*9/5+32);
+  document.getElementById("wx").textContent=PLACE.name+": "+t+"\u00b0C / "+f+"\u00b0F, "+(WMO[c.weather_code]||"Weather");
+ }).catch(function(){document.getElementById("wx").textContent="Weather unavailable"});
+fetch("status.json?"+Date.now())
+ .then(function(r){if(!r.ok)throw 0;return r.json()})
+ .then(function(d){
+  if(d.state===undefined||d.state===null)throw 0;
+  var dot=document.getElementById("dot"),el=document.getElementById("steam");
+  if(d.game){dot.className="dot game";el.textContent="Playing "+d.game;}
+  else if(d.state===0){dot.className="dot";el.textContent="Offline on Steam";}
+  else{dot.className="dot "+(d.state===3||d.state===4?"away":"on");el.textContent=(STATES[d.state]||"Online")+" on Steam";}
+ }).catch(function(){document.getElementById("steam").textContent="Steam status unavailable"});
+</script>
 </body>
 </html>
