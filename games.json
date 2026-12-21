@@ -4,7 +4,7 @@
     {
       "appid": 730,
       "name": "Counter-Strike 2",
-      "minutes": 50700
+      "minutes": 50889
     },
     {
       "appid": 252490,
@@ -62,14 +62,14 @@
       "minutes": 1742
     },
     {
+      "appid": 264710,
+      "name": "Subnautica",
+      "minutes": 1616
+    },
+    {
       "appid": 2357570,
       "name": "Overwatch®",
       "minutes": 1615
-    },
-    {
-      "appid": 264710,
-      "name": "Subnautica",
-      "minutes": 1556
     },
     {
       "appid": 1085660,
@@ -125,6 +125,11 @@
       "appid": 240720,
       "name": "Getting Over It with Bennett Foddy",
       "minutes": 621
+    },
+    {
+      "appid": 1422450,
+      "name": "Deadlock",
+      "minutes": 596
     },
     {
       "appid": 632360,
@@ -190,11 +195,6 @@
       "appid": 2807960,
       "name": "Battlefield™ 6",
       "minutes": 414
-    },
-    {
-      "appid": 1422450,
-      "name": "Deadlock",
-      "minutes": 411
     },
     {
       "appid": 105600,
@@ -305,6 +305,11 @@
       "appid": 677620,
       "name": "Splitgate",
       "minutes": 128
+    },
+    {
+      "appid": 367520,
+      "name": "Hollow Knight",
+      "minutes": 127
     },
     {
       "appid": 688130,
