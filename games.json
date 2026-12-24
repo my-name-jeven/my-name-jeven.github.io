@@ -117,6 +117,11 @@
       "minutes": 750
     },
     {
+      "appid": 3405340,
+      "name": "Megabonk",
+      "minutes": 688
+    },
+    {
       "appid": 920210,
       "name": "LEGO® Star Wars™: The Skywalker Saga",
       "minutes": 641
@@ -285,11 +290,6 @@
       "appid": 2141730,
       "name": "Backrooms: Escape Together",
       "minutes": 183
-    },
-    {
-      "appid": 3405340,
-      "name": "Megabonk",
-      "minutes": 176
     },
     {
       "appid": 438100,
