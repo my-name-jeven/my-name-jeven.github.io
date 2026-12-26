@@ -4,7 +4,7 @@
     {
       "appid": 730,
       "name": "Counter-Strike 2",
-      "minutes": 51315
+      "minutes": 51371
     },
     {
       "appid": 252490,
@@ -117,6 +117,11 @@
       "minutes": 750
     },
     {
+      "appid": 1422450,
+      "name": "Deadlock",
+      "minutes": 693
+    },
+    {
       "appid": 3405340,
       "name": "Megabonk",
       "minutes": 688
@@ -130,11 +135,6 @@
       "appid": 240720,
       "name": "Getting Over It with Bennett Foddy",
       "minutes": 621
-    },
-    {
-      "appid": 1422450,
-      "name": "Deadlock",
-      "minutes": 596
     },
     {
       "appid": 632360,
