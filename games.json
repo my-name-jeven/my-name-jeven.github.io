@@ -4,7 +4,7 @@
     {
       "appid": 730,
       "name": "Counter-Strike 2",
-      "minutes": 51371
+      "minutes": 51398
     },
     {
       "appid": 252490,
@@ -97,6 +97,11 @@
       "minutes": 1014
     },
     {
+      "appid": 3405340,
+      "name": "Megabonk",
+      "minutes": 999
+    },
+    {
       "appid": 4731620,
       "name": "Fortune Mill",
       "minutes": 979
@@ -120,11 +125,6 @@
       "appid": 1422450,
       "name": "Deadlock",
       "minutes": 693
-    },
-    {
-      "appid": 3405340,
-      "name": "Megabonk",
-      "minutes": 688
     },
     {
       "appid": 920210,
@@ -177,6 +177,11 @@
       "minutes": 482
     },
     {
+      "appid": 3892270,
+      "name": "Gamble With Your Friends",
+      "minutes": 464
+    },
+    {
       "appid": 1818750,
       "name": "MultiVersus",
       "minutes": 460
@@ -225,11 +230,6 @@
       "appid": 2217000,
       "name": "Rivals of Aether II",
       "minutes": 362
-    },
-    {
-      "appid": 3892270,
-      "name": "Gamble With Your Friends",
-      "minutes": 348
     },
     {
       "appid": 1501750,
@@ -445,6 +445,11 @@
       "appid": 1818450,
       "name": "STALZONE",
       "minutes": 61
+    },
+    {
+      "appid": 4189120,
+      "name": "Debauchery & Magic",
+      "minutes": 56
     },
     {
       "appid": 823130,
@@ -669,11 +674,6 @@
     {
       "appid": 2708280,
       "name": "ESCAPE FROM BOYKISSER",
-      "minutes": 0
-    },
-    {
-      "appid": 4189120,
-      "name": "Debauchery & Magic",
       "minutes": 0
     }
   ]
